@@ -50,7 +50,6 @@ mprint(A*B)
 mprint(A*4)
 
 
-
 #Matrix Multiplication
 A = torch.tensor([
     [2,7],
